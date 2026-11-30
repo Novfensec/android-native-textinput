@@ -33,7 +33,8 @@ find-links = ["./wheelhouse"]
 
 [tool.uv.pip]
 extra-index-url = [
-    "https://pypi.kivyschool.com/simple"
+    "https://pypi-index.psychowaspx.workers.dev/simple",
+    "https://pypi.anaconda.org/kivyschool/simple",
 ]
 find-links = ["./wheelhouse"]
 
